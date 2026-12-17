@@ -1,4 +1,4 @@
-const rawPeople = [...window.peoplePart1, ...window.peoplePart2, ...window.peoplePart3, ...window.peoplePart4, ...window.peoplePart5, ...window.peoplePart6, ...window.peoplePart7, ...window.peoplePart8];
+const rawPeople = [...window.peoplePart1, ...window.peoplePart2, ...window.peoplePart3, ...window.peoplePart4, ...window.peoplePart5, ...window.peoplePart6, ...window.peoplePart7, ...window.peoplePart8, ...window.peoplePart9];
 const people = rawPeople.map((p, i) => ({ ...p, _uploadOrder: i }));
 
 const labels = {
